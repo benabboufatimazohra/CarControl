@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tuiles : sable quand activées, bleu pétrole sous le doigt, bleu nuit sinon -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/accent" android:state_checked="true" />
+    <item android:color="@color/appui" android:state_pressed="true" />
+    <item android:alpha="0.5" android:color="@color/carte_fond" android:state_enabled="false" />
+    <item android:color="@color/carte_fond" />
+</selector>

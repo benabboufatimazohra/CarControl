@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Car Control</string>
+
+    <!-- Accueil -->
+    <string name="accueil_titre">Car Control</string>
+    <string name="accueil_surtitre">TÉLÉCOMMANDE WI-FI</string>
+    <string name="accueil_sous_titre">Connectez-vous à votre voiture</string>
+    <string name="aucune_voiture">Aucune voiture connectée</string>
+    <string name="voiture_nom">Ma voiture</string>
+    <string name="voiture_type">Voiture ESP32 · Wi-Fi UDP</string>
+    <string name="voiture_description">Connectez le téléphone au Wi-Fi de la voiture, vérifiez l\'adresse IP et le port, puis appuyez sur Connecter.</string>
+    <string name="champ_ip">Adresse IP</string>
+    <string name="champ_port">Port</string>
+    <string name="mode_demo">Mode démo (sans voiture)</string>
+    <string name="hors_ligne">Hors ligne</string>
+    <string name="bouton_connecter">Connecter</string>
+    <string name="erreur_ip">Adresse invalide</string>
+    <string name="erreur_port">Entre 1 et 65535</string>
+    <string name="atout_liaison_titre">Liaison</string>
+    <string name="atout_liaison">Wi-Fi UDP</string>
+    <string name="atout_modes_titre">Modes</string>
+    <string name="atout_modes">Manuel · Auto</string>
+    <string name="atout_securite_titre">Sécurité</string>
+    <string name="atout_securite">Arrêt auto</string>
+    <string name="accueil_pied">Le téléphone ne peut être connecté qu\'à un seul Wi-Fi à la fois : pendant le pilotage, il n\'a donc plus Internet.</string>
+
+    <!-- Pilotage -->
+    <string name="retour">Retour</string>
+    <string name="adresse_port">%1$s : %2$d</string>
+    <string name="demo">Démo</string>
+    <string name="latence">Latence %1$d ms</string>
+    <string name="latence_inconnue">Latence —</string>
+    <string name="batterie">Batterie %1$.1f V</string>
+    <string name="batterie_inconnue">Batterie —</string>
+    <string name="lien_connexion">Connexion…</string>
+    <string name="lien_perdu">Aucune réponse</string>
+
+    <string name="mode_manuel">Manuel</string>
+    <string name="mode_ligne">Ligne</string>
+    <string name="mode_obstacles">Obstacles</string>
+    <string name="mode_auto_info">Mode automatique : la voiture roule seule. STOP pour reprendre la main.</string>
+
+    <string name="distance_titre">Distance devant (capteur ultrason)</string>
+    <string name="distance_inconnue">—</string>
+    <string name="unite_cm">cm</string>
+    <string name="moteur_gauche">Moteur G</string>
+    <string name="moteur_droit">Moteur D</string>
+    <string name="pourcent">%1$d %%</string>
+
+    <string name="phares">Phares</string>
+    <string name="warnings">Warnings</string>
+    <string name="klaxon">Klaxon</string>
+    <string name="stop">STOP</string>
+    <string name="stop_description">Arrêt d\'urgence</string>
+    <string name="actions_legende">Actions et arrêt</string>
+
+    <string name="conduite_legende">Conduite (vitesse, direction)</string>
+    <string name="pivoter_gauche">⟲  Pivoter à gauche</string>
+    <string name="pivoter_droite">Pivoter à droite  ⟳</string>
+    <string name="limite_vitesse">Limite de vitesse : %1$d %%</string>
+
+    <!-- Joystick -->
+    <string name="joy_avancer">Avancer</string>
+    <string name="joy_reculer">Reculer</string>
+    <string name="joy_gauche">Gauche</string>
+    <string name="joy_droite">Droite</string>
+    <string name="joy_description">Joystick de conduite</string>
+</resources>

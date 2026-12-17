@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge_ecran">16dp</dimen>
+    <dimen name="espace">12dp</dimen>
+    <dimen name="petit_espace">8dp</dimen>
+    <dimen name="rayon_carte">16dp</dimen>
+    <dimen name="rayon_bouton">14dp</dimen>
+</resources>

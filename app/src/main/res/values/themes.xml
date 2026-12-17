@@ -1,0 +1,82 @@
+<resources>
+    <!-- Thème « noir profond · bleu pétrole · sable » : toutes les couleurs viennent de colors.xml -->
+    <style name="Theme.CarControl" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/sur_accent</item>
+        <item name="colorPrimaryContainer">@color/bleu_nuit</item>
+        <item name="colorOnPrimaryContainer">@color/creme</item>
+        <item name="colorSecondary">@color/bleu_petrole</item>
+        <item name="colorOnSecondary">@color/creme</item>
+        <item name="colorSecondaryContainer">@color/bleu_nuit</item>
+        <item name="colorOnSecondaryContainer">@color/creme</item>
+        <item name="colorTertiary">@color/bronze</item>
+        <item name="colorError">@color/danger</item>
+        <item name="android:colorBackground">@color/fond_ecran</item>
+        <item name="colorOnBackground">@color/texte_principal</item>
+        <item name="colorSurface">@color/fond_ecran</item>
+        <item name="colorOnSurface">@color/texte_principal</item>
+        <item name="colorSurfaceVariant">@color/carte_fond</item>
+        <item name="colorSurfaceContainerHighest">@color/bleu_nuit</item>
+        <item name="colorOnSurfaceVariant">@color/texte_secondaire</item>
+        <item name="colorOutline">@color/bronze</item>
+        <item name="colorOutlineVariant">@color/carte_bord</item>
+        <item name="android:textColorPrimary">@color/texte_principal</item>
+        <item name="android:textColorSecondary">@color/texte_secondaire</item>
+        <item name="android:textColorHint">@color/texte_secondaire</item>
+        <item name="android:windowBackground">@color/fond_ecran</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Bouton « tuile » de l'écran de pilotage (Phares, Klaxon, Pivoter…) -->
+    <style name="Widget.CarControl.Tuile" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/selecteur_tuile_fond</item>
+        <item name="android:textColor">@color/selecteur_tuile_texte</item>
+        <item name="strokeColor">@color/carte_bord</item>
+        <item name="rippleColor">#33DAC6B6</item>
+        <item name="cornerRadius">@dimen/rayon_bouton</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+    </style>
+
+    <!-- Segments Manuel / Ligne / Obstacles -->
+    <style name="Widget.CarControl.Segment" parent="Widget.Material3.Button.TextButton">
+        <item name="backgroundTint">@color/selecteur_segment_fond</item>
+        <item name="android:textColor">@color/selecteur_tuile_texte</item>
+        <item name="rippleColor">#33DAC6B6</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Bouton principal (Connecter) : sable plein, texte noir -->
+    <style name="Widget.CarControl.Principal" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/sur_accent</item>
+        <item name="rippleColor">#40000101</item>
+        <item name="cornerRadius">@dimen/rayon_bouton</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Petits titres en capitales espacées, façon tableau de bord -->
+    <style name="TextAppearance.CarControl.Legende" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">@color/texte_secondaire</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <style name="TextAppearance.CarControl.Valeur" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/texte_principal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+</resources>

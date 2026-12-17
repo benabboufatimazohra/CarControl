@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Palette de l'application ===== -->
+    <color name="noir_profond">#FF000101</color>
+    <color name="bleu_nuit">#FF0C2E3D</color>
+    <color name="bleu_petrole">#FF186784</color>
+    <color name="bronze">#FF9A7C65</color>
+    <color name="sable">#FFC0A088</color>
+    <color name="creme">#FFDAC6B6</color>
+
+    <!-- Teintes intermédiaires, calculées à partir de la palette -->
+    <color name="nuit_sombre">#FF051820</color>   <!-- entre noir profond et bleu nuit -->
+    <color name="sable_clair">#FFB59A85</color>   <!-- bronze éclairci : texte secondaire lisible sur bleu nuit -->
+
+    <!-- ===== Rôles (c'est ce que les écrans utilisent) ===== -->
+    <color name="fond_ecran">@color/noir_profond</color>
+    <color name="carte_fond">@color/bleu_nuit</color>
+    <color name="carte_fond_fin">@color/nuit_sombre</color>
+    <color name="carte_bord">#59186784</color>    <!-- bleu pétrole à 35 % -->
+    <color name="joystick_fond">@color/bleu_nuit</color>
+    <color name="joystick_anneau">@color/bleu_petrole</color>
+    <color name="texte_principal">@color/creme</color>
+    <color name="texte_secondaire">@color/sable_clair</color>
+
+    <color name="accent">@color/sable</color>
+    <color name="accent_fonce">@color/bronze</color>
+    <color name="sur_accent">@color/noir_profond</color>
+    <color name="appui">@color/bleu_petrole</color>
+
+    <!-- Couleurs d'état, accordées à la palette (tons chauds et désaturés) -->
+    <color name="succes">#FF5FB89A</color>
+    <color name="attention">#FFD9A55B</color>
+    <color name="danger">#FFE0675E</color>
+    <color name="danger_fond">#FF1F0B0A</color>
+
+    <color name="piste_jauge">#FF051820</color>
+</resources>

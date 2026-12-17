@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barre du haut du pilotage : dégradé discret + liseré bas -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape><solid android:color="@color/carte_bord" /></shape>
+    </item>
+    <item android:bottom="1dp">
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="@color/noir_profond"
+                android:startColor="@color/carte_fond_fin" />
+        </shape>
+    </item>
+</layer-list>
