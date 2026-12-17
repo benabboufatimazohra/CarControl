@@ -8,7 +8,7 @@
         <shape>
             <gradient
                 android:angle="270"
-                android:endColor="@color/noir_profond"
+                android:endColor="@color/noir_expresso"
                 android:startColor="@color/carte_fond_fin" />
         </shape>
     </item>

@@ -1,9 +1,13 @@
+<p align="center">
+  <img src="docs/icone.svg" width="128" alt="Icône Car Control">
+</p>
+
 <h1 align="center">Car Control</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/statut-en%20cours-C0A088" alt="Statut : en cours">
-  <img src="https://img.shields.io/badge/Android-Java-186784" alt="Android Java">
-  <img src="https://img.shields.io/badge/minSdk-24-0C2E3D" alt="minSdk 24">
+  <img src="https://img.shields.io/badge/statut-en%20cours-B56E4B" alt="Statut : en cours">
+  <img src="https://img.shields.io/badge/Android-Java-BD4307" alt="Android Java">
+  <img src="https://img.shields.io/badge/minSdk-24-412419" alt="minSdk 24">
 </p>
 
 > 🚧 **Projet en cours de développement.**
@@ -27,9 +31,9 @@ dans [PROTOCOLE.md](PROTOCOLE.md).
 
 ## Palette
 
-| Noir profond | Bleu nuit | Bleu pétrole | Bronze | Sable | Crème |
-|---|---|---|---|---|---|
-| `#000101` | `#0C2E3D` | `#186784` | `#9A7C65` | `#C0A088` | `#DAC6B6` |
+| Cuivre | Orange brûlé | Noir expresso | Brun profond | Brun moka | Taupe | Gris rosé |
+|---|---|---|---|---|---|---|
+| `#B56E4B` | `#BD4307` | `#140B0A` | `#412419` | `#553A2F` | `#8A7978` | `#C8B8B9` |
 
 Toutes les couleurs sont dans `app/src/main/res/values/colors.xml`.
 

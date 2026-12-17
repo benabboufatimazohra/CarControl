@@ -1,24 +1,24 @@
 <resources>
-    <!-- Thème « noir profond · bleu pétrole · sable » : toutes les couleurs viennent de colors.xml -->
+    <!-- Thème « cuivre &amp; expresso » : toutes les couleurs viennent de colors.xml -->
     <style name="Theme.CarControl" parent="Theme.Material3.Dark.NoActionBar">
         <item name="colorPrimary">@color/accent</item>
         <item name="colorOnPrimary">@color/sur_accent</item>
-        <item name="colorPrimaryContainer">@color/bleu_nuit</item>
-        <item name="colorOnPrimaryContainer">@color/creme</item>
-        <item name="colorSecondary">@color/bleu_petrole</item>
-        <item name="colorOnSecondary">@color/creme</item>
-        <item name="colorSecondaryContainer">@color/bleu_nuit</item>
-        <item name="colorOnSecondaryContainer">@color/creme</item>
-        <item name="colorTertiary">@color/bronze</item>
+        <item name="colorPrimaryContainer">@color/brun_profond</item>
+        <item name="colorOnPrimaryContainer">@color/gris_rose</item>
+        <item name="colorSecondary">@color/cuivre</item>
+        <item name="colorOnSecondary">@color/noir_expresso</item>
+        <item name="colorSecondaryContainer">@color/brun_profond</item>
+        <item name="colorOnSecondaryContainer">@color/gris_rose</item>
+        <item name="colorTertiary">@color/taupe</item>
         <item name="colorError">@color/danger</item>
         <item name="android:colorBackground">@color/fond_ecran</item>
         <item name="colorOnBackground">@color/texte_principal</item>
         <item name="colorSurface">@color/fond_ecran</item>
         <item name="colorOnSurface">@color/texte_principal</item>
         <item name="colorSurfaceVariant">@color/carte_fond</item>
-        <item name="colorSurfaceContainerHighest">@color/bleu_nuit</item>
+        <item name="colorSurfaceContainerHighest">@color/brun_profond</item>
         <item name="colorOnSurfaceVariant">@color/texte_secondaire</item>
-        <item name="colorOutline">@color/bronze</item>
+        <item name="colorOutline">@color/taupe</item>
         <item name="colorOutlineVariant">@color/carte_bord</item>
         <item name="android:textColorPrimary">@color/texte_principal</item>
         <item name="android:textColorSecondary">@color/texte_secondaire</item>
@@ -34,20 +34,27 @@
         <item name="backgroundTint">@color/selecteur_tuile_fond</item>
         <item name="android:textColor">@color/selecteur_tuile_texte</item>
         <item name="strokeColor">@color/carte_bord</item>
-        <item name="rippleColor">#33DAC6B6</item>
+        <item name="rippleColor">#33C8B8B9</item>
         <item name="cornerRadius">@dimen/rayon_bouton</item>
         <item name="android:textSize">15sp</item>
         <item name="android:letterSpacing">0.04</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:minHeight">0dp</item>
+        <!-- Tuiles étroites : le texte reste sur une ligne et rétrécit au besoin (jamais « Warni-ngs ») -->
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="autoSizeMinTextSize">11sp</item>
+        <item name="autoSizeMaxTextSize">15sp</item>
     </style>
 
     <!-- Segments Manuel / Ligne / Obstacles -->
     <style name="Widget.CarControl.Segment" parent="Widget.Material3.Button.TextButton">
         <item name="backgroundTint">@color/selecteur_segment_fond</item>
         <item name="android:textColor">@color/selecteur_tuile_texte</item>
-        <item name="rippleColor">#33DAC6B6</item>
+        <item name="rippleColor">#33C8B8B9</item>
         <item name="cornerRadius">12dp</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
@@ -55,11 +62,11 @@
         <item name="android:insetBottom">0dp</item>
     </style>
 
-    <!-- Bouton principal (Connecter) : sable plein, texte noir -->
+    <!-- Bouton principal (Connecter) : orange brûlé plein, texte clair -->
     <style name="Widget.CarControl.Principal" parent="Widget.Material3.Button">
         <item name="backgroundTint">@color/accent</item>
         <item name="android:textColor">@color/sur_accent</item>
-        <item name="rippleColor">#40000101</item>
+        <item name="rippleColor">#40140B0A</item>
         <item name="cornerRadius">@dimen/rayon_bouton</item>
         <item name="android:textSize">16sp</item>
         <item name="android:textStyle">bold</item>

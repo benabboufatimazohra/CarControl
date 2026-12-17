@@ -36,7 +36,7 @@
                     android:layout_height="wrap_content"
                     android:letterSpacing="0.3"
                     android:text="@string/accueil_surtitre"
-                    android:textColor="@color/accent"
+                    android:textColor="@color/accent_fonce"
                     android:textSize="11sp"
                     android:textStyle="bold" />
 
@@ -88,7 +88,7 @@
                     android:layout_height="60dp"
                     android:background="@drawable/bg_icone"
                     android:importantForAccessibility="no"
-                    android:padding="12dp"
+                    android:padding="9dp"
                     android:src="@drawable/ic_voiture" />
 
                 <LinearLayout

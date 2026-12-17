@@ -163,28 +163,33 @@
                 android:gravity="center_vertical"
                 android:orientation="vertical"
                 android:paddingHorizontal="16dp"
-                android:paddingVertical="10dp">
+                android:paddingVertical="8dp">
 
-                <TextView
-                    android:id="@+id/texteDistanceTitre"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/distance_titre"
-                    android:textAppearance="@style/TextAppearance.CarControl.Legende" />
-
+                <!-- Titre à gauche, valeur à droite : tient sur une ligne même si la carte est basse -->
                 <LinearLayout
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:gravity="bottom"
+                    android:baselineAligned="true"
                     android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/texteDistanceTitre"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/distance_titre"
+                        android:textAppearance="@style/TextAppearance.CarControl.Legende" />
 
                     <TextView
                         android:id="@+id/texteDistance"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
                         android:text="@string/distance_inconnue"
                         android:textColor="@color/texte_principal"
-                        android:textSize="40sp"
+                        android:textSize="30sp"
                         android:fontFeatureSettings="tnum"
                         android:textStyle="bold" />
 
@@ -192,7 +197,6 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="6dp"
-                        android:layout_marginBottom="6dp"
                         android:text="@string/unite_cm"
                         android:textColor="@color/texte_secondaire"
                         android:textSize="16sp" />
@@ -343,7 +347,7 @@
                 app:backgroundTint="@color/danger_fond"
                 app:cornerRadius="@dimen/rayon_bouton"
                 app:strokeColor="@color/danger"
-                app:rippleColor="#40E0675E"
+                app:rippleColor="#40E5534B"
                 app:strokeWidth="2dp" />
 
             <TextView

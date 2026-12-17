@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <!-- Icône Car Control : même dessin que app/src/main/res/drawable/ic_launcher_*.xml -->
+  <defs>
+    <clipPath id="forme"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+    <radialGradient id="bg" cx="54" cy="42" r="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#553A2F"/>
+      <stop offset="0.45" stop-color="#2E1913"/>
+      <stop offset="1" stop-color="#140B0A"/>
+    </radialGradient>
+    <linearGradient id="caisse" x1="0" y1="45" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EBC2A6"/>
+      <stop offset="0.22" stop-color="#C98A66"/>
+      <stop offset="0.45" stop-color="#B56E4B"/>
+      <stop offset="0.7" stop-color="#553A2F"/>
+      <stop offset="1" stop-color="#1A0E0B"/>
+    </linearGradient>
+    <linearGradient id="vitre" x1="38" y1="45" x2="60" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#140B0A"/>
+      <stop offset="0.55" stop-color="#4A3530"/>
+      <stop offset="1" stop-color="#140B0A"/>
+    </linearGradient>
+    <linearGradient id="sol" x1="12" y1="0" x2="96" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B56E4B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E0A07A" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#B56E4B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="phare" cx="84.6" cy="55.4" r="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4EA" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFE2C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="feu" cx="23.6" cy="55" r="4.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF4A12" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#BD4307" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="jante" cx="0" cy="0" r="4.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C8B8B9"/>
+      <stop offset="0.7" stop-color="#8A7978"/>
+      <stop offset="1" stop-color="#412419"/>
+    </radialGradient>
+    <g id="roue">
+      <circle r="5.7" fill="#0C0605"/><circle r="4.1" fill="url(#jante)"/>
+      <circle r="3.2" fill="#1A0F0D"/><circle r="1" fill="#BD4307"/>
+    </g>
+  </defs>
+  <g clip-path="url(#forme)">
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <rect x="12" y="66.5" width="84" height="0.45" fill="url(#sol)"/>
+    <g transform="translate(54 58) scale(0.9) translate(-54 -58)">
+      <path fill="url(#caisse)" d="M25,61 C23.6,61 23,60 23,58.6 L23,56 C23,54.8 23.6,54.2 24.8,53.9 C28.4,53.2 32,52 35.6,50.2 C40,48 44.4,46.4 50,46.2 C54.8,46.1 58.4,47 62.4,49 C65.2,50.3 68,51.1 71.6,51.7 C76,52.4 80.4,52.9 83.2,53.8 C85,54.4 85.8,55.6 85.8,57.2 L85.8,58.8 C85.8,60.2 85,61 83.6,61 L77.6,61 A6.9,6.9 0 0 0 63.8,61 L44.2,61 A6.9,6.9 0 0 0 30.4,61 Z"/>
+      <path fill="url(#vitre)" d="M37.6,51 C41.6,48.8 45.6,47.4 50.2,47.3 C54.2,47.2 57.2,48 60.6,49.8 C59.8,50.6 58.8,51 57.4,51 Z"/>
+      <path stroke="#F6E6DC" stroke-opacity="0.6" stroke-width="0.5" fill="none" stroke-linecap="round" d="M26,54.8 C34,53.4 46,53 60,53.2 C68,53.4 76,54 82.6,55.3"/>
+      <circle cx="84.6" cy="55.4" r="6" fill="url(#phare)"/>
+      <rect x="83.2" y="54.8" width="2.4" height="1" rx="0.5" fill="#FFF6EE"/>
+      <circle cx="23.6" cy="55" r="4.5" fill="url(#feu)"/>
+      <rect x="23" y="54.6" width="1.8" height="0.9" rx="0.45" fill="#FF5A22"/>
+      <use href="#roue" x="37.3" y="61"/>
+      <use href="#roue" x="70.7" y="61"/>
+    </g>
+    <g fill="none" stroke="#C98A66" stroke-linecap="round" stroke-width="1.1">
+      <path stroke-opacity="0.9" d="M51.6,38.6 A3.4,3.4 0 0 1 56.4,38.6"/>
+      <path stroke-opacity="0.6" d="M49.4,36.4 A6.5,6.5 0 0 1 58.6,36.4"/>
+      <path stroke-opacity="0.35" d="M47.2,34.2 A9.6,9.6 0 0 1 60.8,34.2"/>
+    </g>
+    <circle cx="54" cy="40.8" r="0.9" fill="#BD4307"/>
+  </g>
+</svg>

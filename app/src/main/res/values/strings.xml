@@ -40,7 +40,7 @@
     <string name="mode_obstacles">Obstacles</string>
     <string name="mode_auto_info">Mode automatique : la voiture roule seule. STOP pour reprendre la main.</string>
 
-    <string name="distance_titre">Distance devant (capteur ultrason)</string>
+    <string name="distance_titre">Distance devant</string>
     <string name="distance_inconnue">—</string>
     <string name="unite_cm">cm</string>
     <string name="moteur_gauche">Moteur G</string>

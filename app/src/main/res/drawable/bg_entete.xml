@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Halo bleu pétrole en haut de l'accueil, qui se fond dans le noir -->
+<!-- Halo brun cuivré en haut de l'accueil, qui se fond dans le noir -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
     <gradient
         android:angle="270"
-        android:centerColor="#1A0C2E3D"
-        android:endColor="@color/noir_profond"
-        android:startColor="#660C2E3D" />
+        android:centerColor="#33412419"
+        android:endColor="@color/noir_expresso"
+        android:startColor="#99412419" />
 </shape>
